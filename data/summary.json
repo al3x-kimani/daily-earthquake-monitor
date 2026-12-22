@@ -1,0 +1,13 @@
+{
+    "date": "2026-12-21",
+    "total_earthquakes": 41,
+    "average_magnitude": 3.84,
+    "most_active_region": "Alaska",
+    "regional_event_count": 19,
+    "largest_event": {
+        "magnitude": 5.5,
+        "place": "54 km W of Atka, Alaska",
+        "depth": 118.503,
+        "time": "2026-12-21T20:47:04.311000+00:00"
+    }
+}

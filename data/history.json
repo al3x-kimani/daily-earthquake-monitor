@@ -1,0 +1,10 @@
+[
+    {
+        "date": "2026-12-21",
+        "total_earthquakes": 41,
+        "average_magnitude": 3.84,
+        "most_active_region": "Alaska",
+        "regional_event_count": 19,
+        "largest_magnitude": 5.5
+    }
+]

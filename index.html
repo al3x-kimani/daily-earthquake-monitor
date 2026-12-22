@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Global Earthquake Monitor</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <!-- Your own CSS -->
+   <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>GLOBAL EARTHQUAKE MONITOR</h1>
+    <p>Daily seismic activity monitoring and analysis</p>
+</header>
+
+<main>
+
+    <section class="stats">
+        <div class="stat-card">
+            <h3>Total Earthquakes</h3>
+            <p id="total">Loading...</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Average Magnitude</h3>
+            <p id="average">Loading...</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Most Active Region</h3>
+            <p id="region">Loading...</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Largest Magnitude</h3>
+            <p id="largest">Loading...</p>
+        </div>
+    </section>
+
+    <section class="map-section">
+
+    <h2>Global Seismic Activity</h2>
+
+    <div class="map-controls">
+        <label for="magnitude-filter">
+            Minimum Magnitude:
+        </label>
+
+        <select id="magnitude-filter">
+            <option value="0">All earthquakes</option>
+            <option value="2.5">2.5+</option>
+            <option value="3">3.0+</option>
+            <option value="4">4.0+</option>
+            <option value="5">5.0+</option>
+        </select>
+
+<label for="depth-filter">Filter by earthquake depth:</label>
+
+<select id="depth-filter">
+    <option value="all">All depths</option>
+    <option value="shallow">Shallow (0–70 km)</option>
+    <option value="intermediate">Intermediate (70–300 km)</option>
+    <option value="deep">Deep (300+ km)</option>
+</select>
+
+    </div>
+
+    <div id="map"></div>
+
+    <p id="visible-count"></p>
+
+</section>
+
+<!-- EARTHQUAKE MAGNITUDE DISTRIBUTION -->
+
+<section class="chart-section">
+    <h2>Earthquake Magnitude Distribution</h2>
+    <div class="chart-container">
+        <canvas id="magnitude-chart"></canvas>
+    </div>
+</section>
+
+<!-- EARTHQUAKE DEPTH DISTRIBUTION -->
+
+<section class="chart-section">
+    <h2>Earthquake Depth Distribution</h2>
+
+    <div class="chart-container">
+        <canvas id="depth-chart"></canvas>
+    </div>
+</section>
+
+<!-- DAILY EARTHQUAKE ACTIVITY TREND -->
+
+<section class="chart-section">
+
+    <h2>Daily Earthquake Activity Trend</h2>
+
+    <div class="chart-container">
+        <canvas id="daily-trend-chart"></canvas>
+    </div>
+
+</section>
+
+<!-- REGIONAL EARTHQUAKE ANALYSIS -->
+
+<section class="chart-section">
+
+    <h2>Regional Earthquake Distribution</h2>
+
+    <div class="chart-container">
+        <canvas id="regional-chart"></canvas>
+    </div>
+
+</section>
+
+<!-- EARTHQUAKE MAGNITUDE VS DEPTH -->
+
+<section class="chart-section">
+
+    <h2>Earthquake Magnitude vs Depth</h2>
+
+    <div class="chart-container">
+        <canvas id="magnitude-depth-chart"></canvas>
+    </div>
+
+</section>
+
+    <section class="largest-event">
+        <h2>Largest Earthquake</h2>
+        <div id="largest-details">Loading earthquake details...</div>
+    </section>
+
+    <section class="table-section">
+        <h2>Recent Earthquakes</h2>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Magnitude</th>
+                        <th>Location</th>
+                        <th>Depth (km)</th>
+                        <th>Date & Time (UTC)</th>
+                    </tr>
+                </thead>
+
+                <tbody id="earthquake-table">
+                    <tr>
+                        <td colspan="4">Loading data...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Data source: USGS Earthquake Hazards Program</p>
+    <p id="report-date"></p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="map.js"></script>
+
+</body>
+</html>
