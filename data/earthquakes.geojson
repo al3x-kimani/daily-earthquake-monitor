@@ -6,19 +6,19 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -67.17,
-                    18.1316666666667,
-                    66.36
+                    -121.953330993652,
+                    37.7931671142578,
+                    9.14000034332275
                 ]
             },
             "properties": {
-                "id": "pr71542028",
-                "magnitude": 2.56,
-                "place": "4 km W of Hormigueros, Puerto Rico",
-                "time": "2026-12-21T23:25:50.820000+00:00",
-                "depth": 66.36,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542028",
-                "region": "Puerto Rico"
+                "id": "nc75482216",
+                "magnitude": 3.74,
+                "place": "3 km NE of San Ramon, CA",
+                "time": "2026-12-22T23:23:33.440000+00:00",
+                "depth": 9.14000034332275,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482216",
+                "region": "CA"
             }
         },
         {
@@ -26,18 +26,18 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -176.356,
-                    50.898,
-                    12.2
+                    -150.029,
+                    61.627,
+                    54.9
                 ]
             },
             "properties": {
-                "id": "aka2026zfnfvl",
-                "magnitude": 3.1,
-                "place": "110 km S of Adak, Alaska",
-                "time": "2026-12-21T21:44:06.257000+00:00",
-                "depth": 12.2,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfnfvl",
+                "id": "aka2026zhiamk",
+                "magnitude": 3.2,
+                "place": "11 km W of Houston, Alaska",
+                "time": "2026-12-22T21:07:11.791000+00:00",
+                "depth": 54.9,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhiamk",
                 "region": "Alaska"
             }
         },
@@ -46,99 +46,19 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -174.948,
-                    51.443,
-                    12.9
-                ]
-            },
-            "properties": {
-                "id": "aka2026zfmdmd",
-                "magnitude": 3.7,
-                "place": "98 km SSW of Atka, Alaska",
-                "time": "2026-12-21T21:11:18.666000+00:00",
-                "depth": 12.9,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfmdmd",
-                "region": "Alaska"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -155.493166666667,
-                    19.1508333333333,
-                    33.25
-                ]
-            },
-            "properties": {
-                "id": "hv75087722",
-                "magnitude": 2.51,
-                "place": "5 km SSW of P\u0101hala, Hawaii",
-                "time": "2026-12-21T20:56:39.050000+00:00",
-                "depth": 33.25,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087722",
-                "region": "Hawaii"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -174.9995,
-                    52.2169,
-                    118.503
-                ]
-            },
-            "properties": {
-                "id": "us7000u7qu",
-                "magnitude": 5.5,
-                "place": "54 km W of Atka, Alaska",
-                "time": "2026-12-21T20:47:04.311000+00:00",
-                "depth": 118.503,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu",
-                "region": "Alaska"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -80.8167,
-                    7.6776,
+                    -126.3616,
+                    42.4938,
                     10.0
                 ]
             },
             "properties": {
-                "id": "us7000u7qc",
-                "magnitude": 4.4,
-                "place": "9 km WSW of Quebrada del Rosario, Panama",
-                "time": "2026-12-21T20:12:06.778000+00:00",
-                "depth": 10.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qc",
-                "region": "Panama"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -137.702,
-                    58.571,
-                    5.0
-                ]
-            },
-            "properties": {
-                "id": "aka2026zfirrz",
+                "id": "us7000u7y9",
                 "magnitude": 4.2,
-                "place": "89 km WNW of Elfin Cove, Alaska",
-                "time": "2026-12-21T19:27:30.289000+00:00",
-                "depth": 5.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfirrz",
-                "region": "Alaska"
+                "place": "155 km W of Port Orford, Oregon",
+                "time": "2026-12-22T20:39:53.449000+00:00",
+                "depth": 10.0,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y9",
+                "region": "Oregon"
             }
         },
         {
@@ -146,318 +66,18 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    141.4622,
-                    29.1149,
-                    54.115
-                ]
-            },
-            "properties": {
-                "id": "us7000u7pn",
-                "magnitude": 5.1,
-                "place": "Izu Islands, Japan region",
-                "time": "2026-12-21T18:55:31.717000+00:00",
-                "depth": 54.115,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn",
-                "region": "Japan region"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -156.43,
-                    56.55,
-                    23.0
-                ]
-            },
-            "properties": {
-                "id": "aka2026zfgjvw",
-                "magnitude": 3.3,
-                "place": "122 km SSE of Ugashik, Alaska",
-                "time": "2026-12-21T18:18:45.994000+00:00",
-                "depth": 23.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfgjvw",
-                "region": "Alaska"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -78.5653,
-                    -5.1927,
+                    -172.1082,
+                    -17.2391,
                     10.0
                 ]
             },
             "properties": {
-                "id": "us7000u7pb",
-                "magnitude": 4.3,
-                "place": "48 km NNW of La Peca, Peru",
-                "time": "2026-12-21T18:13:29.933000+00:00",
+                "id": "us7000u7y7",
+                "magnitude": 5.2,
+                "place": "229 km SE of Hihifo, Tonga",
+                "time": "2026-12-22T20:21:08.767000+00:00",
                 "depth": 10.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pb",
-                "region": "Peru"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -142.714,
-                    60.569,
-                    11.4
-                ]
-            },
-            "properties": {
-                "id": "aka2026zffxdc",
-                "magnitude": 2.5,
-                "place": "96 km S of McCarthy, Alaska",
-                "time": "2026-12-21T18:04:03.687000+00:00",
-                "depth": 11.4,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zffxdc",
-                "region": "Alaska"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    112.8761,
-                    -9.4352,
-                    35.0
-                ]
-            },
-            "properties": {
-                "id": "us7000u7nf",
-                "magnitude": 4.6,
-                "place": "136 km S of Dampit, Indonesia",
-                "time": "2026-12-21T16:56:42.307000+00:00",
-                "depth": 35.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf",
-                "region": "Indonesia"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    34.3729,
-                    -11.1023,
-                    10.0
-                ]
-            },
-            "properties": {
-                "id": "us7000u7n8",
-                "magnitude": 4.9,
-                "place": "28 km W of Liuli, Tanzania",
-                "time": "2026-12-21T16:53:05.186000+00:00",
-                "depth": 10.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7n8",
-                "region": "Tanzania"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -148.6586,
-                    56.688,
-                    10.0
-                ]
-            },
-            "properties": {
-                "id": "us7000u7p3",
-                "magnitude": 3.4,
-                "place": "242 km ESE of Chiniak, Alaska",
-                "time": "2026-12-21T16:51:07.349000+00:00",
-                "depth": 10.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7p3",
-                "region": "Alaska"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -150.772,
-                    62.676,
-                    82.7
-                ]
-            },
-            "properties": {
-                "id": "aka2026zeyjbs",
-                "magnitude": 3.1,
-                "place": "20 km N of Petersville, Alaska",
-                "time": "2026-12-21T14:17:56.806000+00:00",
-                "depth": 82.7,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zeyjbs",
-                "region": "Alaska"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -66.7708333333333,
-                    18.0298333333333,
-                    13.88
-                ]
-            },
-            "properties": {
-                "id": "pr71541998",
-                "magnitude": 3.03,
-                "place": "1 km N of Magas Arriba, Puerto Rico",
-                "time": "2026-12-21T14:00:29.800000+00:00",
-                "depth": 13.88,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541998",
-                "region": "Puerto Rico"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -74.1972,
-                    -37.4066,
-                    10.0
-                ]
-            },
-            "properties": {
-                "id": "us7000u7lw",
-                "magnitude": 4.1,
-                "place": "53 km WNW of Lebu, Chile",
-                "time": "2026-12-21T13:45:04.001000+00:00",
-                "depth": 10.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lw",
-                "region": "Chile"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -74.202,
-                    -37.349,
-                    10.0
-                ]
-            },
-            "properties": {
-                "id": "us7000u7lu",
-                "magnitude": 4.2,
-                "place": "56 km WNW of Lebu, Chile",
-                "time": "2026-12-21T13:35:09.859000+00:00",
-                "depth": 10.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lu",
-                "region": "Chile"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -152.166,
-                    59.872,
-                    89.2
-                ]
-            },
-            "properties": {
-                "id": "aka2026zewvbm",
-                "magnitude": 3.1,
-                "place": "21 km WNW of Anchor Point, Alaska",
-                "time": "2026-12-21T13:31:46.475000+00:00",
-                "depth": 89.2,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zewvbm",
-                "region": "Alaska"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    141.9074,
-                    38.9596,
-                    56.682
-                ]
-            },
-            "properties": {
-                "id": "us7000u7lr",
-                "magnitude": 4.5,
-                "place": "20 km SE of \u014cfunato, Japan",
-                "time": "2026-12-21T13:15:54.068000+00:00",
-                "depth": 56.682,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lr",
-                "region": "Japan"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    43.6766,
-                    38.866,
-                    10.0
-                ]
-            },
-            "properties": {
-                "id": "us7000u7lg",
-                "magnitude": 5.3,
-                "place": "32 km ESE of Erci\u015f, Turkey",
-                "time": "2026-12-21T12:40:37.432000+00:00",
-                "depth": 10.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg",
-                "region": "Turkey"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -149.805,
-                    61.563,
-                    55.9
-                ]
-            },
-            "properties": {
-                "id": "aka2026zemhzn",
-                "magnitude": 2.8,
-                "place": "7 km S of Houston, Alaska",
-                "time": "2026-12-21T08:16:51.432000+00:00",
-                "depth": 55.9,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zemhzn",
-                "region": "Alaska"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -175.6391,
-                    -18.4544,
-                    264.352
-                ]
-            },
-            "properties": {
-                "id": "us7000u7kg",
-                "magnitude": 4.4,
-                "place": "176 km W of Neiafu, Tonga",
-                "time": "2026-12-21T08:00:44.353000+00:00",
-                "depth": 264.352,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kg",
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7",
                 "region": "Tonga"
             }
         },
@@ -466,19 +86,19 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    179.4645,
-                    51.5569,
-                    81.59
+                    -121.949333190918,
+                    37.7958335876465,
+                    7.73999977111816
                 ]
             },
             "properties": {
-                "id": "us7000u7nj",
-                "magnitude": 3.9,
-                "place": "271 km W of Adak, Alaska",
-                "time": "2026-12-21T07:37:53.489000+00:00",
-                "depth": 81.59,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nj",
-                "region": "Alaska"
+                "id": "nc75482091",
+                "magnitude": 2.65,
+                "place": "3 km NE of San Ramon, CA",
+                "time": "2026-12-22T19:56:35.810000+00:00",
+                "depth": 7.73999977111816,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482091",
+                "region": "CA"
             }
         },
         {
@@ -486,39 +106,19 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -149.771,
-                    61.554,
-                    54.1
-                ]
-            },
-            "properties": {
-                "id": "aka2026zekxnz",
-                "magnitude": 3.7,
-                "place": "8 km SSE of Houston, Alaska",
-                "time": "2026-12-21T07:34:50.315000+00:00",
-                "depth": 54.1,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zekxnz",
-                "region": "Alaska"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -65.5325,
-                    -27.7143,
+                    -78.6952,
+                    3.902,
                     10.0
                 ]
             },
             "properties": {
-                "id": "us7000u7kb",
-                "magnitude": 5.0,
-                "place": "8 km NE of La Cocha, Argentina",
-                "time": "2026-12-21T07:23:11.957000+00:00",
+                "id": "us7000u7y1",
+                "magnitude": 4.7,
+                "place": "152 km WSW of Santa Genoveva de Docord\u00f3, Colombia",
+                "time": "2026-12-22T19:55:01.062000+00:00",
                 "depth": 10.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb",
-                "region": "Argentina"
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y1",
+                "region": "Colombia"
             }
         },
         {
@@ -526,19 +126,39 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    140.5808,
-                    36.1702,
-                    40.166
+                    -17.7905,
+                    64.6137,
+                    10.0
                 ]
             },
             "properties": {
-                "id": "us7000u7k7",
+                "id": "us7000u7xj",
+                "magnitude": 5.4,
+                "place": "120 km S of Akureyri, Iceland",
+                "time": "2026-12-22T17:43:31.332000+00:00",
+                "depth": 10.0,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj",
+                "region": "Iceland"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    67.6018,
+                    -1.3491,
+                    10.0
+                ]
+            },
+            "properties": {
+                "id": "us7000u7x8",
                 "magnitude": 4.6,
-                "place": "15 km S of \u014carai, Japan",
-                "time": "2026-12-21T06:54:06.166000+00:00",
-                "depth": 40.166,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7k7",
-                "region": "Japan"
+                "place": "Carlsberg Ridge",
+                "time": "2026-12-22T16:37:59.594000+00:00",
+                "depth": 10.0,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x8",
+                "region": "Carlsberg Ridge"
             }
         },
         {
@@ -546,19 +166,19 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    70.8368,
-                    36.2748,
-                    103.507
+                    -3.8537,
+                    37.0406,
+                    7.412
                 ]
             },
             "properties": {
-                "id": "us7000u7k0",
-                "magnitude": 4.3,
-                "place": "65 km S of Jurm, Afghanistan",
-                "time": "2026-12-21T06:35:25.096000+00:00",
-                "depth": 103.507,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7k0",
-                "region": "Afghanistan"
+                "id": "us7000u7x6",
+                "magnitude": 4.8,
+                "place": "2 km WNW of Agr\u00f3n, Spain",
+                "time": "2026-12-22T16:32:35.699000+00:00",
+                "depth": 7.412,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6",
+                "region": "Spain"
             }
         },
         {
@@ -566,18 +186,18 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -147.885,
-                    62.338,
-                    1.0
+                    -157.387,
+                    54.807,
+                    5.0
                 ]
             },
             "properties": {
-                "id": "aka2026zeigur",
-                "magnitude": 2.5,
-                "place": "58 km NW of Eureka Roadhouse, Alaska",
-                "time": "2026-12-21T06:15:31.825000+00:00",
-                "depth": 1.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zeigur",
+                "id": "aka2026zgwbbz",
+                "magnitude": 3.0,
+                "place": "165 km SE of Perryville, Alaska",
+                "time": "2026-12-22T15:08:05.723000+00:00",
+                "depth": 5.0,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgwbbz",
                 "region": "Alaska"
             }
         },
@@ -586,78 +206,18 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -149.449,
-                    62.201,
-                    44.1
+                    149.3026,
+                    -6.5535,
+                    68.056
                 ]
             },
             "properties": {
-                "id": "aka2026zefxfz",
-                "magnitude": 2.5,
-                "place": "21 km ENE of Susitna North, Alaska",
-                "time": "2026-12-21T05:04:33.077000+00:00",
-                "depth": 44.1,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zefxfz",
-                "region": "Alaska"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    174.7845,
-                    51.7655,
-                    35.0
-                ]
-            },
-            "properties": {
-                "id": "us7000u7jd",
-                "magnitude": 4.3,
-                "place": "162 km SE of Attu Station, Alaska",
-                "time": "2026-12-21T05:03:48.916000+00:00",
-                "depth": 35.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7jd",
-                "region": "Alaska"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -156.953,
-                    56.559,
-                    81.9
-                ]
-            },
-            "properties": {
-                "id": "aka2026zefuoc",
-                "magnitude": 2.5,
-                "place": "94 km ENE of Chignik, Alaska",
-                "time": "2026-12-21T05:01:34.015000+00:00",
-                "depth": 81.9,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zefuoc",
-                "region": "Alaska"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    147.6117,
-                    -7.2934,
-                    46.888
-                ]
-            },
-            "properties": {
-                "id": "us7000u7j0",
+                "id": "us7000u7w9",
                 "magnitude": 4.5,
-                "place": "85 km SSW of Finschhafen, Papua New Guinea",
-                "time": "2026-12-21T04:11:00.728000+00:00",
-                "depth": 46.888,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7j0",
+                "place": "46 km SW of Kandrian, Papua New Guinea",
+                "time": "2026-12-22T15:00:29.682000+00:00",
+                "depth": 68.056,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7w9",
                 "region": "Papua New Guinea"
             }
         },
@@ -666,58 +226,18 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -71.9557,
-                    -15.9571,
-                    119.902
+                    -152.927,
+                    60.108,
+                    128.8
                 ]
             },
             "properties": {
-                "id": "us7000u7iy",
-                "magnitude": 4.2,
-                "place": "8 km NE of Lluta, Peru",
-                "time": "2026-12-21T04:08:12.710000+00:00",
-                "depth": 119.902,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7iy",
-                "region": "Peru"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -174.9116,
-                    -17.842,
-                    205.106
-                ]
-            },
-            "properties": {
-                "id": "us7000u7ir",
-                "magnitude": 4.9,
-                "place": "132 km NW of Neiafu, Tonga",
-                "time": "2026-12-21T01:48:45.915000+00:00",
-                "depth": 205.106,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ir",
-                "region": "Tonga"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -173.0413,
-                    51.5724,
-                    35.0
-                ]
-            },
-            "properties": {
-                "id": "us7000u7ip",
-                "magnitude": 3.2,
-                "place": "105 km SE of Atka, Alaska",
-                "time": "2026-12-21T01:22:59.375000+00:00",
-                "depth": 35.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ip",
+                "id": "aka2026zgurkd",
+                "magnitude": 4.1,
+                "place": "68 km WNW of Happy Valley, Alaska",
+                "time": "2026-12-22T14:26:53.778000+00:00",
+                "depth": 128.8,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgurkd",
                 "region": "Alaska"
             }
         },
@@ -726,18 +246,58 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    87.9249,
-                    50.2156,
+                    -124.558334350586,
+                    40.6935005187988,
+                    22.5300006866455
+                ]
+            },
+            "properties": {
+                "id": "nc75482006",
+                "magnitude": 3.35,
+                "place": "28 km WNW of Ferndale, CA",
+                "time": "2026-12-22T12:58:27.010000+00:00",
+                "depth": 22.5300006866455,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482006",
+                "region": "CA"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.9106,
+                    -7.5189,
                     10.0
                 ]
             },
             "properties": {
-                "id": "us7000u7in",
+                "id": "us7000u7vv",
                 "magnitude": 4.4,
-                "place": "16 km SE of Aktash, Russia",
-                "time": "2026-12-21T01:19:39.238000+00:00",
+                "place": "130 km NNE of Ruteng, Indonesia",
+                "time": "2026-12-22T12:48:21.255000+00:00",
                 "depth": 10.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7in",
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7vv",
+                "region": "Indonesia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    165.4691,
+                    55.5117,
+                    10.0
+                ]
+            },
+            "properties": {
+                "id": "us7000u7vj",
+                "magnitude": 4.5,
+                "place": "203 km ESE of Ust\u2019-Kamchatsk Staryy, Russia",
+                "time": "2026-12-22T11:33:18.465000+00:00",
+                "depth": 10.0,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7vj",
                 "region": "Russia"
             }
         },
@@ -746,18 +306,18 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -157.944,
-                    55.238,
-                    5.0
+                    -159.387,
+                    55.512,
+                    55.3
                 ]
             },
             "properties": {
-                "id": "aka2026zdxqvb",
-                "magnitude": 2.9,
-                "place": "106 km SE of Perryville, Alaska",
-                "time": "2026-12-21T00:58:24.535000+00:00",
-                "depth": 5.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdxqvb",
+                "id": "aka2026zgmjqz",
+                "magnitude": 3.7,
+                "place": "43 km S of Ivanof Bay, Alaska",
+                "time": "2026-12-22T10:18:13.292000+00:00",
+                "depth": 55.3,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgmjqz",
                 "region": "Alaska"
             }
         },
@@ -766,19 +326,19 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -66.9428333333333,
-                    18.5071666666667,
-                    16.2
+                    -117.59783,
+                    34.03483,
+                    3.63
                 ]
             },
             "properties": {
-                "id": "pr71541993",
-                "magnitude": 2.6,
-                "place": "3 km N of Quebradillas, Puerto Rico",
-                "time": "2026-12-21T00:56:43.350000+00:00",
-                "depth": 16.2,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541993",
-                "region": "Puerto Rico"
+                "id": "ci41593248",
+                "magnitude": 2.96,
+                "place": "3 km SE of Ontario, CA",
+                "time": "2026-12-22T09:36:23.360000+00:00",
+                "depth": 3.63,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41593248",
+                "region": "CA"
             }
         },
         {
@@ -786,19 +346,19 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -157.676,
-                    55.074,
-                    5.0
+                    104.4741,
+                    -6.0516,
+                    30.82
                 ]
             },
             "properties": {
-                "id": "aka2026zdxgsz",
-                "magnitude": 3.9,
-                "place": "131 km SE of Perryville, Alaska",
-                "time": "2026-12-21T00:45:58.498000+00:00",
-                "depth": 5.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdxgsz",
-                "region": "Alaska"
+                "id": "us7000u7v7",
+                "magnitude": 5.0,
+                "place": "111 km SW of Bandar Lampung, Indonesia",
+                "time": "2026-12-22T09:30:13.456000+00:00",
+                "depth": 30.82,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7v7",
+                "region": "Indonesia"
             }
         },
         {
@@ -806,19 +366,239 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -92.0008,
-                    -0.0743,
+                    168.2416,
+                    -44.2958,
                     10.0
                 ]
             },
             "properties": {
-                "id": "us7000u7ic",
-                "magnitude": 4.8,
-                "place": "150 km NW of Puerto Villamil, Ecuador",
-                "time": "2026-12-21T00:06:19.742000+00:00",
+                "id": "us7000u7v5",
+                "magnitude": 3.9,
+                "place": "83 km NNW of Arthurs Point, New Zealand",
+                "time": "2026-12-22T09:13:13.443000+00:00",
                 "depth": 10.0,
-                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ic",
-                "region": "Ecuador"
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7v5",
+                "region": "New Zealand"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -169.446333333333,
+                    52.9151666666667,
+                    -0.46
+                ]
+            },
+            "properties": {
+                "id": "av94561343",
+                "magnitude": 2.65,
+                "place": "39 km W of Nikolski, Alaska",
+                "time": "2026-12-22T08:43:49.400000+00:00",
+                "depth": -0.46,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94561343",
+                "region": "Alaska"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -150.531,
+                    63.091,
+                    123.4
+                ]
+            },
+            "properties": {
+                "id": "aka2026zghkyd",
+                "magnitude": 2.7,
+                "place": "67 km N of Petersville, Alaska",
+                "time": "2026-12-22T07:49:36.775000+00:00",
+                "depth": 123.4,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zghkyd",
+                "region": "Alaska"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -176.3839,
+                    51.153,
+                    36.086
+                ]
+            },
+            "properties": {
+                "id": "us7000u7un",
+                "magnitude": 4.3,
+                "place": "82 km SSE of Adak, Alaska",
+                "time": "2026-12-22T06:14:53.174000+00:00",
+                "depth": 36.086,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7un",
+                "region": "Alaska"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -73.5616,
+                    -38.9123,
+                    34.867
+                ]
+            },
+            "properties": {
+                "id": "us7000u7uc",
+                "magnitude": 4.9,
+                "place": "41 km WSW of Carahue, Chile",
+                "time": "2026-12-22T05:42:50.246000+00:00",
+                "depth": 34.867,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7uc",
+                "region": "Chile"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -69.5121,
+                    -20.6323,
+                    57.194
+                ]
+            },
+            "properties": {
+                "id": "us7000u7u6",
+                "magnitude": 3.4,
+                "place": "36 km SSE of La Tirana, Chile",
+                "time": "2026-12-22T04:39:42.814000+00:00",
+                "depth": 57.194,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u6",
+                "region": "Chile"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -173.463,
+                    -18.7536,
+                    10.0
+                ]
+            },
+            "properties": {
+                "id": "us7000u7u1",
+                "magnitude": 4.7,
+                "place": "56 km ESE of Neiafu, Tonga",
+                "time": "2026-12-22T03:46:50.062000+00:00",
+                "depth": 10.0,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u1",
+                "region": "Tonga"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -73.7341,
+                    -38.8972,
+                    32.091
+                ]
+            },
+            "properties": {
+                "id": "us7000u7tr",
+                "magnitude": 4.5,
+                "place": "53 km WSW of Carahue, Chile",
+                "time": "2026-12-22T02:20:41.181000+00:00",
+                "depth": 32.091,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tr",
+                "region": "Chile"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    160.2466,
+                    51.8132,
+                    23.278
+                ]
+            },
+            "properties": {
+                "id": "us7000u7tf",
+                "magnitude": 4.9,
+                "place": "176 km SE of Vilyuchinsk, Russia",
+                "time": "2026-12-22T01:16:19.029000+00:00",
+                "depth": 23.278,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tf",
+                "region": "Russia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    130.447,
+                    -5.3599,
+                    100.951
+                ]
+            },
+            "properties": {
+                "id": "us7000u7tc",
+                "magnitude": 4.6,
+                "place": "257 km W of Tual, Indonesia",
+                "time": "2026-12-22T00:48:58.228000+00:00",
+                "depth": 100.951,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tc",
+                "region": "Indonesia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -159.26,
+                    55.372,
+                    3.7
+                ]
+            },
+            "properties": {
+                "id": "aka2026zfsliz",
+                "magnitude": 2.7,
+                "place": "60 km S of Perryville, Alaska",
+                "time": "2026-12-22T00:20:17.450000+00:00",
+                "depth": 3.7,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfsliz",
+                "region": "Alaska"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    93.6104,
+                    32.3849,
+                    10.0
+                ]
+            },
+            "properties": {
+                "id": "us7000u7t6",
+                "magnitude": 4.5,
+                "place": "178 km NE of Nagqu, China",
+                "time": "2026-12-22T00:13:16.262000+00:00",
+                "depth": 10.0,
+                "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7t6",
+                "region": "China"
             }
         }
     ]
