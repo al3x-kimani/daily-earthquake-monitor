@@ -46,5 +46,13 @@
         "most_active_region": "Alaska",
         "regional_event_count": 14,
         "largest_magnitude": 5.5
+    },
+    {
+        "date": "2026-12-27",
+        "total_earthquakes": 43,
+        "average_magnitude": 4.03,
+        "most_active_region": "Puerto Rico",
+        "regional_event_count": 6,
+        "largest_magnitude": 5.8
     }
 ]

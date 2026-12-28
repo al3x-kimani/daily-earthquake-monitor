@@ -1,13 +1,13 @@
 {
-    "date": "2026-12-26",
-    "total_earthquakes": 35,
-    "average_magnitude": 3.57,
-    "most_active_region": "Alaska",
-    "regional_event_count": 14,
+    "date": "2026-12-27",
+    "total_earthquakes": 43,
+    "average_magnitude": 4.03,
+    "most_active_region": "Puerto Rico",
+    "regional_event_count": 6,
     "largest_event": {
-        "magnitude": 5.5,
-        "place": "190 km SSE of Baubau, Indonesia",
-        "depth": 639.433,
-        "time": "2026-12-26T21:08:37.510000+00:00"
+        "magnitude": 5.8,
+        "place": "234 km WSW of Kavieng, Papua New Guinea",
+        "depth": 10.0,
+        "time": "2026-12-27T21:43:33.640000+00:00"
     }
 }
