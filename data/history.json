@@ -70,5 +70,13 @@
         "most_active_region": "Alaska",
         "regional_event_count": 13,
         "largest_magnitude": 5.3
+    },
+    {
+        "date": "2026-12-30",
+        "total_earthquakes": 73,
+        "average_magnitude": 3.35,
+        "most_active_region": "Alaska",
+        "regional_event_count": 44,
+        "largest_magnitude": 6.0
     }
 ]
