@@ -1,13 +1,13 @@
 {
-    "date": "2026-12-30",
-    "total_earthquakes": 73,
-    "average_magnitude": 3.35,
+    "date": "2026-12-31",
+    "total_earthquakes": 58,
+    "average_magnitude": 3.21,
     "most_active_region": "Alaska",
-    "regional_event_count": 44,
+    "regional_event_count": 38,
     "largest_event": {
         "magnitude": 6.0,
-        "place": "50 km WNW of San Antonio de los Cobres, Argentina",
-        "depth": 186.875,
-        "time": "2026-12-30T13:08:41.538000+00:00"
+        "place": "144 km S of Boyolangu, Indonesia",
+        "depth": 67.0,
+        "time": "2026-12-31T02:17:00.127000+00:00"
     }
 }
